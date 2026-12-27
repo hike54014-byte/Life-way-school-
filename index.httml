@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Life Way School, Visakhapatnam</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3f9fd;--card:#fff;--ink:#10243f;--soft:#4a607d;--sky:#1596c8;--sun:#ff8a1f;--navy:#10244a}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#081426;--card:#112440;--ink:#eaf3ff;--soft:#a9bdd8}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:'Baloo 2',sans-serif;line-height:1.1;margin:0 0 12px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;display:flex;gap:10px;align-items:center;padding:10px 5%;background:var(--card);box-shadow:0 2px 14px #0002}
+header b{font:800 20px 'Baloo 2',sans-serif;flex:1}
+a.btn{display:inline-block;padding:11px 20px;border-radius:40px;background:var(--sun);color:#1c1000;font-weight:600;text-decoration:none;box-shadow:0 5px 0 #b95800}
+a.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #b95800}
+.hero{text-align:center;padding:40px 5% 24px;color:#fff;background:linear-gradient(#10244a,#1596c8)}
+.coin{width:150px;height:150px;border-radius:50%;box-shadow:0 0 0 6px #ffd45c,0 0 50px #ffd45c99}
+h1{font-size:clamp(38px,9vw,68px);margin:22px 0 6px}
+.stage{height:290px;perspective:900px;touch-action:pan-y;cursor:grab;margin-top:20px}
+.scene{position:relative;width:0;height:100%;margin:auto;transform-style:preserve-3d;transform:translateY(-10px) rotateX(-16deg) rotateY(var(--r,-25deg))}
+.b,.b i,.ground{position:absolute;transform-style:preserve-3d}
+.b{width:74px;height:var(--h);left:calc(var(--x) - 37px);bottom:50px}
+.b i{top:0;height:100%;border:3px solid var(--c);background:repeating-linear-gradient(#0000 0 16px,var(--c) 16px 30px),repeating-linear-gradient(90deg,#ffe9a3 0 12px,var(--c) 12px 22px)}
+.f{width:74px;transform:translateZ(35px)}.k{width:74px;transform:rotateY(180deg) translateZ(35px)}
+.r{width:70px;left:2px;transform:rotateY(90deg) translateZ(37px);filter:brightness(.75)}
+.l{width:70px;left:2px;transform:rotateY(-90deg) translateZ(37px);filter:brightness(.85)}
+.b .t{width:74px;height:70px;top:-35px;background:#ffd45c;border:0;transform:rotateX(90deg)}
+.ground{width:340px;height:200px;left:-170px;bottom:-50px;border-radius:30px;background:#3fa45b;transform:rotateX(90deg)}
+section{padding:54px 6%;max-width:900px;margin:auto}
+h2{font-size:34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;perspective:800px}
+.card{background:var(--card);border-radius:22px;padding:24px;border-bottom:6px solid var(--sky);box-shadow:0 14px 30px #0a2a5020;transition:transform .4s}
+.card:hover,.card:active{transform:rotateX(8deg) translateY(-6px)}
+.card p{color:var(--soft)}
+footer{background:var(--navy);color:#fff;text-align:center;padding:30px 6%}
+@media(prefers-reduced-motion:no-preference){
+.coin{animation:spin 6s ease-in-out infinite}
+.hero h1,.hero p{animation:up .8s both}.hero p{animation-delay:.2s}
+.js .card{opacity:0;transform:rotateX(-35deg) translateY(50px)}
+.js .card.in{opacity:1;transform:none;transition:.7s}
+.js .card.in:active{transform:rotateX(8deg) translateY(-6px)}
+}
+@keyframes spin{0%,55%{transform:perspective(600px) rotateY(0)}100%{transform:perspective(600px) rotateY(360deg)}}
+@keyframes up{from{opacity:0;transform:translateY(30px)}}
+</style>
+</head>
+<body>
+<header><img src="logo.png" alt="" width="44" height="44"><b>Life Way School</b><a class="btn" href="#contact">Admissions</a></header>
+<div class="hero">
+<img class="coin" src="logo.png" alt="Life Way School logo">
+<h1>Better education.<br>Better life.</h1>
+<p>Nursery to Class 10 · English medium · Recognised by Govt. of A.P.</p>
+<div class="stage" id="stage" aria-label="3D illustration of three school buildings"><div class="scene" id="scene"><div class="ground"></div></div></div>
+<small>Swipe sideways to turn the campus (illustration)</small>
+</div>
+<section><h2>Classes</h2><div class="grid">
+<div class="card"><h3>Early years</h3><p>Nursery, LKG and UKG</p></div>
+<div class="card"><h3>Primary</h3><p>Classes 1 to 5</p></div>
+<div class="card"><h3>High school</h3><p>Classes 6 to 10</p></div>
+</div></section>
+<section><h2>Find our three buildings</h2><div class="grid">
+<div class="card"><h3>Building 1</h3><a class="btn" href="https://www.google.com/maps?q=17.6688279,83.1975776">Open map</a></div>
+<div class="card"><h3>Building 2</h3><a class="btn" href="https://www.google.com/maps?q=17.6685643,83.1975045">Open map</a></div>
+<div class="card"><h3>Building 3</h3><a class="btn" href="https://www.google.com/maps?q=17.6684672,83.1973460">Open map</a></div>
+</div></section>
+<section id="contact"><h2>Admissions</h2><div class="card">
+<p>20-27-5/2, Nadupuru, Pedagantyada, Gajuwaka, Visakhapatnam – 530044</p>
+<a class="btn" href="https://wa.me/918099446006?text=Hello%2C%20I%20would%20like%20admission%20information.">WhatsApp us</a>
+<p>Call <a href="tel:+918099446006" style="color:var(--sky)">8099446006</a></p>
+</div></section>
+<footer>Life Way School, Visakhapatnam</footer>
+<script>
+const scene=document.getElementById('scene'),stage=document.getElementById('stage');
+[[-100,110,'#e0603c'],[0,165,'#1f6fb2'],[100,130,'#7a4fb0']].forEach(([x,h,c])=>scene.insertAdjacentHTML('beforeend',`<div class="b" style="--x:${x}px;--h:${h}px;--c:${c}">${['f','k','r','l','t'].map(n=>`<i class="${n}"></i>`).join('')}</div>`));
+let r=-25,last=null,t=0;
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+stage.onpointerdown=e=>last=e.clientX;
+stage.onpointermove=e=>{if(last!==null){r+=(e.clientX-last)*.6;last=e.clientX;scene.style.setProperty('--r',r+'deg')}};
+onpointerup=onpointercancel=()=>last=null;
+if(!still)(function sway(){t+=.008;if(last===null)scene.style.setProperty('--r',r+Math.sin(t)*25+'deg');requestAnimationFrame(sway)})();
+if('IntersectionObserver' in window){document.documentElement.classList.add('js');const o=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.2});document.querySelectorAll('.card').forEach(c=>o.observe(c))}
+</script>
+</body>
+</html>
